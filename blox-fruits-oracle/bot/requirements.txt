@@ -1,0 +1,8 @@
+# System package also needed: sudo apt install tesseract-ocr
+discord.py>=2.4,<3
+PyGithub>=2.3,<3
+aiohttp>=3.9,<4
+numpy>=2.0,<3
+opencv-python-headless>=4.9,<5
+pillow>=10.3
+pytesseract>=0.3.10,<0.4

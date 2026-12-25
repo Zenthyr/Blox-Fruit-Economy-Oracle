@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Blox Fruits Oracle</title>
+<meta name="claude:search" content="Blox Fruits trade value tracker. Check verified item prices, price charts, win/fair/loss trades and a local inventory.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><h1>Blox Fruits Oracle</h1><span id="updated"></span><button id="lang">Tiếng Việt</button></header>
+<main>
+<section><h2 data-t="market"></h2><input id="q" type="search" aria-label="Search items"><div class="scroll"><table id="list"></table></div></section>
+<section id="detail"><h2 id="name" data-t="pick"></h2><div id="chart"></div><div id="audit"></div></section>
+<section class="wide"><h2 data-t="trade"></h2><div class="sides"><fieldset id="give"></fieldset><fieldset id="get"></fieldset></div>
+<p id="verdict" aria-live="polite"></p><button id="solve" data-t="solve"></button> <button id="card" data-t="card"></button><div id="offers"></div></section>
+<section class="wide"><h2 data-t="inv"></h2><select id="add" aria-label="Item"></select> <button id="addBtn" data-t="add"></button><ul id="inv"></ul><p id="worth"></p></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+<script src="app.js"></script></body></html>
