@@ -1,0 +1,1984 @@
+{
+ "generated_at": "2026-12-25T12:46:31.555556+00:00",
+ "unit": "REU",
+ "audit": {
+  "accepted_trades": 0,
+  "rejected": {}
+ },
+ "market": {
+  "storage_index_14d_pct": null,
+  "inflation_warning": false
+ },
+ "items": {
+  "rocket": {
+   "name": "Rocket",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_rocket": {
+   "name": "Permanent Rocket",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "spin": {
+   "name": "Spin",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_spin": {
+   "name": "Permanent Spin",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "blade": {
+   "name": "Blade",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_blade": {
+   "name": "Permanent Blade",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "spring": {
+   "name": "Spring",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_spring": {
+   "name": "Permanent Spring",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "bomb": {
+   "name": "Bomb",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_bomb": {
+   "name": "Permanent Bomb",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "smoke": {
+   "name": "Smoke",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_smoke": {
+   "name": "Permanent Smoke",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "spike": {
+   "name": "Spike",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_spike": {
+   "name": "Permanent Spike",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "flame": {
+   "name": "Flame",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_flame": {
+   "name": "Permanent Flame",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "ice": {
+   "name": "Ice",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_ice": {
+   "name": "Permanent Ice",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "sand": {
+   "name": "Sand",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_sand": {
+   "name": "Permanent Sand",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "dark": {
+   "name": "Dark",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_dark": {
+   "name": "Permanent Dark",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "eagle": {
+   "name": "Eagle",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_eagle": {
+   "name": "Permanent Eagle",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "diamond": {
+   "name": "Diamond",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_diamond": {
+   "name": "Permanent Diamond",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "light": {
+   "name": "Light",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_light": {
+   "name": "Permanent Light",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "rubber": {
+   "name": "Rubber",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_rubber": {
+   "name": "Permanent Rubber",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "ghost": {
+   "name": "Ghost",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_ghost": {
+   "name": "Permanent Ghost",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "magma": {
+   "name": "Magma",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_magma": {
+   "name": "Permanent Magma",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "quake": {
+   "name": "Quake",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_quake": {
+   "name": "Permanent Quake",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "buddha": {
+   "name": "Buddha",
+   "kind": "physical",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_buddha": {
+   "name": "Permanent Buddha",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "love": {
+   "name": "Love",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_love": {
+   "name": "Permanent Love",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "creation": {
+   "name": "Creation",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_creation": {
+   "name": "Permanent Creation",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "spider": {
+   "name": "Spider",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_spider": {
+   "name": "Permanent Spider",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "sound": {
+   "name": "Sound",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_sound": {
+   "name": "Permanent Sound",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "phoenix": {
+   "name": "Phoenix",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_phoenix": {
+   "name": "Permanent Phoenix",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "portal": {
+   "name": "Portal",
+   "kind": "physical",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_portal": {
+   "name": "Permanent Portal",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "lightning": {
+   "name": "Lightning",
+   "kind": "physical",
+   "tier": "B",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_lightning": {
+   "name": "Permanent Lightning",
+   "kind": "perm",
+   "tier": "B",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "pain": {
+   "name": "Pain",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_pain": {
+   "name": "Permanent Pain",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "blizzard": {
+   "name": "Blizzard",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_blizzard": {
+   "name": "Permanent Blizzard",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "gravity": {
+   "name": "Gravity",
+   "kind": "physical",
+   "tier": "E",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_gravity": {
+   "name": "Permanent Gravity",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "mammoth": {
+   "name": "Mammoth",
+   "kind": "physical",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_mammoth": {
+   "name": "Permanent Mammoth",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "trex": {
+   "name": "T-Rex",
+   "kind": "physical",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_trex": {
+   "name": "Permanent T-Rex",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "dough": {
+   "name": "Dough",
+   "kind": "physical",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_dough": {
+   "name": "Permanent Dough",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "shadow": {
+   "name": "Shadow",
+   "kind": "physical",
+   "tier": "C",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_shadow": {
+   "name": "Permanent Shadow",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "venom": {
+   "name": "Venom",
+   "kind": "physical",
+   "tier": "C",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [
+    {
+     "code": "rework_hype",
+     "text": "Rework expected: speculative demand"
+    }
+   ],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_venom": {
+   "name": "Permanent Venom",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [
+    {
+     "code": "rework_hype",
+     "text": "Rework expected: speculative demand"
+    }
+   ],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "gas": {
+   "name": "Gas",
+   "kind": "physical",
+   "tier": "B",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_gas": {
+   "name": "Permanent Gas",
+   "kind": "perm",
+   "tier": "B",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "spirit": {
+   "name": "Spirit",
+   "kind": "physical",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_spirit": {
+   "name": "Permanent Spirit",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "tiger": {
+   "name": "Tiger",
+   "kind": "physical",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_tiger": {
+   "name": "Permanent Tiger",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "yeti": {
+   "name": "Yeti",
+   "kind": "physical",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_yeti": {
+   "name": "Permanent Yeti",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "magnet": {
+   "name": "Magnet",
+   "kind": "physical",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_magnet": {
+   "name": "Permanent Magnet",
+   "kind": "perm",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "kitsune": {
+   "name": "Kitsune",
+   "kind": "physical",
+   "tier": "B",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_kitsune": {
+   "name": "Permanent Kitsune",
+   "kind": "perm",
+   "tier": "B",
+   "fair": 4000.0,
+   "source": "robux_peg",
+   "confidence": null,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 1
+   }
+  },
+  "control": {
+   "name": "Control",
+   "kind": "physical",
+   "tier": "B",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_control": {
+   "name": "Permanent Control",
+   "kind": "perm",
+   "tier": "B",
+   "fair": 4000.0,
+   "source": "robux_peg",
+   "confidence": null,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 1
+   }
+  },
+  "dragon_east": {
+   "name": "Dragon (East)",
+   "kind": "physical",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "dragon_west": {
+   "name": "Dragon (West)",
+   "kind": "physical",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "perm_dragon": {
+   "name": "Permanent Dragon",
+   "kind": "perm",
+   "tier": "B",
+   "fair": 5000.0,
+   "source": "robux_peg",
+   "confidence": null,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 1
+   }
+  },
+  "storage_1": {
+   "name": "+1 Fruit Storage",
+   "kind": "gamepass",
+   "tier": "B",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "mastery_2x": {
+   "name": "2x Mastery",
+   "kind": "gamepass",
+   "tier": "B",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "money_2x": {
+   "name": "2x Money",
+   "kind": "gamepass",
+   "tier": "B",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "boss_drops_2x": {
+   "name": "2x Boss Drops",
+   "kind": "gamepass",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "fast_boats": {
+   "name": "Fast Boats",
+   "kind": "gamepass",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "dark_blade": {
+   "name": "Dark Blade",
+   "kind": "gamepass",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "fruit_notifier": {
+   "name": "Fruit Notifier",
+   "kind": "gamepass",
+   "tier": "D",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "skin_galaxy_kitsune": {
+   "name": "Galaxy Empyrean Kitsune",
+   "kind": "skin",
+   "tier": "A",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "skin_crimson_kitsune": {
+   "name": "Crimson Kitsune",
+   "kind": "skin",
+   "tier": "A",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "skin_ember_dragon_west": {
+   "name": "Ember Dragon (West)",
+   "kind": "skin",
+   "tier": "A",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "skin_purple_lightning": {
+   "name": "Purple Lightning",
+   "kind": "skin",
+   "tier": "A",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "skin_red_lightning": {
+   "name": "Red Lightning",
+   "kind": "skin",
+   "tier": "A",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  },
+  "skin_green_lightning": {
+   "name": "Green Lightning",
+   "kind": "skin",
+   "tier": "A",
+   "fair": null,
+   "source": "insufficient_data",
+   "confidence": 0,
+   "samples": 0,
+   "outliers": 0,
+   "bid": null,
+   "ask": null,
+   "trades_24h": 0,
+   "trades_7d": 0,
+   "regional_fair": null,
+   "flags": [],
+   "forecast": {
+    "status": "insufficient_history",
+    "days_of_history": 0
+   }
+  }
+ }
+}
