@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:31:31.823276+00:00",
+ "generated_at": "2026-12-31T01:03:17.633014+00:00",
  "unit": "REU",
  "audit": {
   "accepted_trades": 0,
@@ -1616,8 +1616,9 @@
    "regional_fair": null,
    "flags": [],
    "forecast": {
-    "status": "insufficient_history",
-    "days_of_history": 6
+    "status": "heuristic_uncalibrated",
+    "change_7d_pct": 0.0,
+    "change_14d_pct": 0.0
    }
   },
   "control": {
@@ -1656,8 +1657,9 @@
    "regional_fair": null,
    "flags": [],
    "forecast": {
-    "status": "insufficient_history",
-    "days_of_history": 6
+    "status": "heuristic_uncalibrated",
+    "change_7d_pct": 0.0,
+    "change_14d_pct": 0.0
    }
   },
   "dragon_east": {
@@ -1716,8 +1718,9 @@
    "regional_fair": null,
    "flags": [],
    "forecast": {
-    "status": "insufficient_history",
-    "days_of_history": 6
+    "status": "heuristic_uncalibrated",
+    "change_7d_pct": 0.0,
+    "change_14d_pct": 0.0
    }
   },
   "storage_1": {
